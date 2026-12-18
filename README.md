@@ -12,9 +12,9 @@ Group shortcuts into folders, pin apps to the dock and control music from a comp
 
 ## Videos
 
-### Promo · Реклама — 1:02
+### LumaDeck Spotlight · Проморолик — 1:02
 
-https://github.com/user-attachments/assets/a74e5e13-501f-45c1-b6e7-596669b21146
+https://github.com/user-attachments/assets/c020a041-d5d5-4d72-8175-71b0dc1db950
 
 [Download MP4 / Скачать проморолик](https://github.com/m66397837-gif/LumaDeck/raw/refs/heads/main/promo.mp4)
 
